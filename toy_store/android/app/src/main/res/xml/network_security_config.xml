@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Server Laravel untuk pengembangan berjalan tanpa TLS (http://10.0.2.2:8000 untuk
+  emulator, atau http://IP-LAN-komputer:8000 untuk HP fisik), sehingga cleartext
+  diizinkan agar aplikasi dapat terhubung.
+
+  Untuk produksi: gunakan HTTPS pada server Laravel lalu ubah nilai di bawah
+  menjadi false (atau hapus atribut networkSecurityConfig dari AndroidManifest).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
